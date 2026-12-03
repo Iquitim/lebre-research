@@ -6,9 +6,11 @@ This repository answers one question: **how were the LEBRE results obtained?** I
 
 > **LEBRE** (*Lifecycle-governed Evidence-Based Resource Evolution*) is an online, one-step-ahead forecaster for time series with inputs, at a fixed cost per step. Its structural core accepts each structural change by an anytime-valid sequential test (e-process) of predictive improvement — removals included — against the forecast each unit can improve (external inputs against the core forecast, which already contains the target's own past); layer M1 adds a precision expert that sleeps while it carries no weight, and layer M2 starts the forecast from a declared trivial reference.
 >
-> The current state is **LEBRE v0.55**, **promoted** on 2026-10-17 by a pre-registered binding rule in a single evaluation on a new reserve of 84 series (no family worse than v0.54 beyond the margin, ratios 0.993 to 1.008; placebo random-walk inputs in the final structure on 0 of 84 series, against 4 for v0.54; median per-series cost 0.989 of v0.54's). It has declared scope limits (a small significant loss on basins, where a recursive-least-squares ARX of the same cost class is better): see `docs/architecture/LEBRE_v0.55_FREEZE_RECORD.md`. Its self-contained specification and technical report is `docs/architecture/pdf/LEBRE_ARCHITECTURE_v0.55_SPEC_{EN,PTBR}.pdf`. The previous version, v0.54 (promoted 2026-10-13), remains frozen.
+> The current promoted version is **LEBRE v0.55**, **promoted** on 2026-10-17 by a pre-registered binding rule in a single evaluation on a new reserve of 84 series (no family worse than v0.54 beyond the margin, ratios 0.993 to 1.008; placebo random-walk inputs in the final structure on 0 of 84 series, against 4 for v0.54; median per-series cost 0.989 of v0.54's). It has declared scope limits (a small significant loss on basins, where a recursive-least-squares ARX of the same cost class is better): see `docs/architecture/LEBRE_v0.55_FREEZE_RECORD.md`. Its self-contained specification and technical report is `docs/architecture/pdf/LEBRE_ARCHITECTURE_v0.55_SPEC_{EN,PTBR}.pdf`. The previous version, v0.54 (promoted 2026-10-13), remains frozen.
 
 The installable library [`lebre`](https://github.com/Iquitim/lebre) (0.4.0 implements v0.55; 0.3.0, v0.54; 0.2.0, v0.53; 0.1.0, v0.52-r1) and the paper (`paper/`, which describes v0.52) point back to this repository. Development and validations of v0.53, v0.54 and v0.55 were run in the public [LEBRE Lab](https://github.com/Iquitim/lebre-lab).
+
+The v0.56 line is experimental. Both C5 and D4 failed validation; the final evaluation was not run. See the [experiment index](experiments/INDEX.md#towards-v056-from-25-oct-2026).
 
 ## Where to start
 
@@ -23,9 +25,9 @@ The installable library [`lebre`](https://github.com/Iquitim/lebre) (0.4.0 imple
 | Get the canonical model configuration | v0.55: [`configs/lebre_v055_canonical.json`](configs/lebre_v055_canonical.json); v0.54: [`configs/lebre_v054_canonical.json`](configs/lebre_v054_canonical.json); v0.53: [`configs/lebre_v053_canonical.json`](configs/lebre_v053_canonical.json); v0.52: [`configs/lebre_v052_canonical.json`](configs/lebre_v052_canonical.json) |
 | Set up the environment and toolchains | [`environment/`](environment/), [`tools/README.md`](tools/README.md), [`data/README.md`](data/README.md) |
 | Check integrity of the frozen versions | `python scripts/verify_integrity.py` |
-| Check that results still regenerate | `python scripts/reproduce_smoke.py` |
+| Run the offline v0.55 regression smoke check | `python scripts/reproduce_smoke_v055.py`; for the historical full replay and input checks see [Reproducibility, v0.55](REPRODUCIBILITY.md#10-lebre-v055) |
 | Check the library (0.1.0, the core) against published predictions | `python scripts/check_lebre_package.py` |
-| Use the installable library | `pip install lebre` (0.2.0 = v0.53; [repository](https://github.com/Iquitim/lebre), [doi:10.5281/zenodo.23073983](https://doi.org/10.5281/zenodo.23073983)) |
+| Use the installable library | `pip install lebre==0.4.0` (architecture v0.55; [PyPI](https://pypi.org/project/lebre/0.4.0/), [versioned Zenodo record](https://doi.org/10.5281/zenodo.23443352)) |
 
 ## Repository layout
 

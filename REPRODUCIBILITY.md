@@ -1,6 +1,6 @@
-# Reproducibility map — LEBRE v0.52-r1 and v0.53
+# Reproducibility map — LEBRE v0.52-r1 through v0.56
 
-Sections 0 to 7 cover v0.52-r1; section 8 covers v0.53.
+Sections 0–7 cover v0.52-r1; sections 8–10 cover the promoted v0.53–v0.55; section 11 records the unpromoted v0.56 line.
 
 Every number in the v0.52 specification, revision 1 (`docs/architecture/pdf/LEBRE_ARCHITECTURE_v0.52_SPEC_r1_{EN,PTBR}.pdf`), traces to a script, its inputs and its outputs listed here. All paths are relative to the repository root. The spec builder reads the numbers from the output files at build time (`docs/architecture/pdf_source/v052_data.py`); no number is typed by hand.
 
@@ -146,3 +146,76 @@ v0.55 was developed in the public **LEBRE Lab** (rounds D1 to D4, the fixed benc
 | Integrity | `docs/architecture/LEBRE_v0.55_SHA256SUMS.txt` (64 files), `LEBRE_v0.55_SPEC_SHA256SUMS.txt` (specification) | `python scripts/verify_integrity.py` |
 
 **Caveats.** The reserve is consumed: re-running reproduces the published result, but it is not a new evaluation. The foundation models of the comparison ran on a GPU (CUDA build of torch 2.11.0); a partial CPU run was discarded unanalysed (`experiments/LEBRE-V0.55-COMP-01/RUN_NOTAS.md`). GPU kernels are not guaranteed bit for bit across hardware, so their numbers may differ in the last digits. The dense NLMS ARX diverges on some series and is reported with per-series medians.
+
+### What the offline v0.55 smoke check covers
+
+Run `python scripts/reproduce_smoke_v055.py` with NumPy 2.2.5 (the CI version).
+It checks regression behavior on committed synthetic fixtures. It does not
+load external data, reproduce the 84-series result, or independently validate
+statistical claims. The historical `scripts/reproduce_smoke.py` is for
+v0.52-r1 and can skip stages that lack artifacts.
+
+### Historical v0.55 final evaluation, in an isolated checkout
+
+This is a replay on the **already consumed v0.55** data, not a new validation.
+The current branch does not ship the raw snapshots or per-step prediction
+files. Use the original snapshot bytes. A fresh download is usable only if
+it passes the frozen hashes; providers can revise historical files. Never
+update a published hash to accept a different snapshot. See the snapshot
+and loader paths above; data not used in this evaluation are not needed by
+the input verifier.
+
+From a checkout of this guide, with full history (fetch before starting if
+necessary), activate an environment with CPython 3.11, NumPy 2.2.5 and
+pandas 2.2.3. Windows is the reference platform. Use Git Bash or another
+Bash shell for this example:
+
+```bash
+set -euo pipefail
+work="$(mktemp -d)"
+git worktree add --detach "$work/replay" HEAD
+git worktree add --detach "$work/proto" b0522a062a7fd61bfdaff25827b213922916c4d4
+# Copy the original data/external_v052, external_v053, external_v054 and
+# external_v055 snapshots to their matching paths under "$work/replay/data".
+python scripts/verify_replay_v055.py inputs "$work/replay"
+
+stage="$work/replay/experiments/LEBRE-V0.55-FINAL-01"
+export LEBRE055_PROTO="$work/proto/experiments/LEBRE-V0.55-PROTO-01"
+test ! -e "$stage/preds"
+python "$stage/final_run.py" | tee "$work/run.log"
+# A worker failure is logged, not necessarily returned as the process exit status.
+if grep -q 'ERRO' "$work/run.log"; then
+  echo 'Replay worker failed; inspect run.log.' >&2
+  exit 1
+fi
+test "$(find "$stage/preds" -maxdepth 1 -name '*.json' | wc -l)" -eq 84
+test "$(find "$stage/preds" -maxdepth 1 -name '*.npz' | wc -l)" -eq 84
+# Remove only the copied summary so a stale file cannot pass verification.
+rm -- "$stage/FINAL_RESULTADO.json"
+python "$stage/final_analise.py"
+python scripts/verify_replay_v055.py summary "$work/replay"
+```
+
+Inspect the replay log and keep worktrees until the results have been
+reviewed. The summary verifier compares all 84 per-series and aggregate
+records against the tracked result, requires exact discrete results, and
+uses relative tolerance 1e-8 and absolute tolerance 1e-10 on floats.
+It does not assert that the raw predictions were bit-identical. Any
+difference should be investigated; a failed or incomplete replay is not
+evidence of equivalence. Do not commit or copy the replay over the frozen
+outputs.
+
+## 11. LEBRE v0.56 (experimental, not promoted)
+
+The [experiment index](experiments/INDEX.md#towards-v056-from-25-oct-2026)
+records the two pre-registered validations. [C5](experiments/LEBRE-V0.56-VAL-01)
+did not meet the hydrology criterion; [D4](experiments/LEBRE-V0.56-VAL-02/VAL2_RESULTADO.md)
+met it but failed in buildings. The final evaluation was not run. Its
+reserve is not an input to these smoke checks or to experimental
+development. Use synthetic or previously consumed development inputs for
+regressions; preregister any future validation on new series before seeing
+its outcomes.
+
+The [D4-G prototype](experiments/LEBRE-V0.56-PROTO-03/) adds a causal scale
+reset and output guard. CI exercises synthetic restart regressions only;
+this is not a new validation or grounds for promotion.

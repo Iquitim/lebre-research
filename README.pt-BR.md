@@ -13,9 +13,11 @@ Este repositório responde a uma pergunta: **como os resultados da LEBRE foram o
 
 > **LEBRE** (*Lifecycle-governed Evidence-Based Resource Evolution*) é um previsor online de um passo à frente para séries temporais com entradas, com custo fixo por passo. O núcleo estrutural aceita cada mudança de estrutura por um teste sequencial sempre válido (e-process) de melhora preditiva — inclusive remoções — contra a previsão que cada unidade pode melhorar (entradas externas contra a previsão do núcleo, que já contém o passado do próprio alvo); a camada M1 acrescenta um especialista de precisão que dorme enquanto não tem peso, e a camada M2 faz a previsão partir de uma referência trivial declarada.
 >
-> O estado atual é a **LEBRE v0.55**, **promovida** em 17/10/2026 por regra pré-registrada e vinculante, numa avaliação única em uma reserva nova de 84 séries (nenhuma família pior que a v0.54 além da margem, razões de 0,993 a 1,008; entradas placebo, passeios aleatórios, na estrutura final em 0 de 84 séries, contra 4 na v0.54; custo mediano por série de 0,989 vez o da v0.54). Tem limites de escopo declarados (piora pequena e significativa nas bacias, onde um ARX de mínimos quadrados recursivos da mesma classe de custo é melhor): ver `docs/architecture/LEBRE_v0.55_FREEZE_RECORD.md`. A especificação e relatório técnico autocontidos estão em `docs/architecture/pdf/LEBRE_ARCHITECTURE_v0.55_SPEC_PTBR.pdf`. A versão anterior, v0.54 (promovida em 13/10/2026), continua congelada.
+> A versão promovida atual é a **LEBRE v0.55**, **promovida** em 17/10/2026 por regra pré-registrada e vinculante, numa avaliação única em uma reserva nova de 84 séries (nenhuma família pior que a v0.54 além da margem, razões de 0,993 a 1,008; entradas placebo, passeios aleatórios, na estrutura final em 0 de 84 séries, contra 4 na v0.54; custo mediano por série de 0,989 vez o da v0.54). Tem limites de escopo declarados (piora pequena e significativa nas bacias, onde um ARX de mínimos quadrados recursivos da mesma classe de custo é melhor): ver `docs/architecture/LEBRE_v0.55_FREEZE_RECORD.md`. A especificação e relatório técnico autocontidos estão em `docs/architecture/pdf/LEBRE_ARCHITECTURE_v0.55_SPEC_PTBR.pdf`. A versão anterior, v0.54 (promovida em 13/10/2026), continua congelada.
 
 A biblioteca instalável [`lebre`](https://github.com/Iquitim/lebre) (a 0.4.0 implementa a v0.55; a 0.3.0, a v0.54; a 0.2.0, a v0.53; a 0.1.0, a v0.52-r1) e o artigo (`paper/`, que descreve a v0.52) remetem a este repositório. O desenvolvimento e as validações da v0.53, da v0.54 e da v0.55 foram feitos no [LEBRE Lab](https://github.com/Iquitim/lebre-lab), público.
+
+A linha v0.56 é experimental. C5 e D4 falharam na validação; a avaliação final não foi executada. Veja o [índice de experimentos](experiments/INDEX.md#towards-v056-from-25-oct-2026).
 
 ## Por onde começar
 
@@ -30,8 +32,8 @@ A biblioteca instalável [`lebre`](https://github.com/Iquitim/lebre) (a 0.4.0 im
 | Configuração canônica | v0.55: [`configs/lebre_v055_canonical.json`](configs/lebre_v055_canonical.json); v0.54: [`configs/lebre_v054_canonical.json`](configs/lebre_v054_canonical.json); v0.53: [`configs/lebre_v053_canonical.json`](configs/lebre_v053_canonical.json); v0.52: [`configs/lebre_v052_canonical.json`](configs/lebre_v052_canonical.json) |
 | Ambiente, ferramentas e dados | [`environment/`](environment/), [`tools/README.md`](tools/README.md), [`data/README.md`](data/README.md) |
 | Conferir a integridade dos congelamentos | `python scripts/verify_integrity.py` |
-| Conferir que os resultados ainda se regeneram | `python scripts/reproduce_smoke.py` |
-| Usar a biblioteca instalável | `pip install lebre` (0.2.0 = v0.53; [repositório](https://github.com/Iquitim/lebre), [doi:10.5281/zenodo.23073983](https://doi.org/10.5281/zenodo.23073983)) |
+| Rodar a checagem rápida da v0.55, sem rede | `python scripts/reproduce_smoke_v055.py`; para a reprodução histórica completa e a checagem dos dados, veja o [guia de reprodução da v0.55](REPRODUCIBILITY.md#10-lebre-v055) |
+| Usar a biblioteca instalável | `pip install lebre==0.4.0` (arquitetura v0.55; [PyPI](https://pypi.org/project/lebre/0.4.0/), [versão no Zenodo](https://doi.org/10.5281/zenodo.23443352)) |
 
 ## Pastas principais
 
