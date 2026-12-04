@@ -1,0 +1,4 @@
+# Errata de relato da edição 03: janela curta indefinida
+As 93 séries terminaram todas as previsões. O programa histórico tentou calcular quantis da **janela curta de 200 a 2.000 passos**, indicador secundário declarado como “reportado sem decidir”. Uma razão 0/0 nessa janela produziu réplicas não finitas; após o filtro histórico, a coleção da família ficou vazia e NumPy lançou IndexError. Não houve ajuste de modelo nem de seleção.
+
+`concluir_relatorio_edicao03.py` finaliza o relatório **exclusivamente** das 372 trajetórias já gravadas, verificadas por hashes. R1–R8, MSE principal, aquecimento, seeds, bootstrap principal, coorte e resultados das previsões não mudam. O código mantém a agregação original na janela curta: onde a razão ou o intervalo era indefinido, registra `null`, em vez de excluir séries ou completar valores. Nenhuma previsão é recalculada. Uma impossibilidade também no escore principal continuaria bloqueando a decisão.
