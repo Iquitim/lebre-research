@@ -1,0 +1,427 @@
+{
+  "schema": 1,
+  "retrieved_utc": "2026-12-04T21:01:12+00:00",
+  "original_other_files": 41,
+  "revised": {
+    "data/external_v056/open_meteo/eolica_Conj__Anemus.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.2053&longitude=-36.5931&start_date=2024-01-01&end_date=2025-12-31&hourly=wind_speed_100m%2Cwind_direction_100m%2Cwind_speed_10m%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "0a944f380d5ba5ce3c0d0d1d11f09cb1cf470f21ebff208da132602a54680b8d",
+      "sha256": "f9fcc749778fc52be02156aa302e4d6e01a9cf83c79fd1d8498f1d98c56b88a8",
+      "bytes": 656900,
+      "site": "Conj. Anemus",
+      "hours": 17544,
+      "first": "2024-01-01 00:00:00",
+      "last": "2025-12-31 23:00:00",
+      "units": {
+        "wind_speed_100m": "km/h",
+        "wind_direction_100m": "°",
+        "wind_speed_10m": "km/h",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "wind_speed_100m": 1.0,
+        "wind_direction_100m": 1.0,
+        "wind_speed_10m": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -6.221441,
+      "grid_lon": -36.5719
+    },
+    "data/external_v056/open_meteo/eolica_Conj__Atlântica.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.8950&longitude=-50.3139&start_date=2024-01-01&end_date=2025-12-31&hourly=wind_speed_100m%2Cwind_direction_100m%2Cwind_speed_10m%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "ee0d9751c9962247602e3f1d0a93c532e362702d074eac2c008b0414e5f13a98",
+      "sha256": "9986f2c998ab163f628931c8735dcc108d2e4b49e8bfd68e091038a64476700b",
+      "bytes": 648138,
+      "site": "Conj. Atlântica",
+      "hours": 17544,
+      "first": "2024-01-01 00:00:00",
+      "last": "2025-12-31 23:00:00",
+      "units": {
+        "wind_speed_100m": "km/h",
+        "wind_direction_100m": "°",
+        "wind_speed_10m": "km/h",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "wind_speed_100m": 1.0,
+        "wind_direction_100m": 1.0,
+        "wind_speed_10m": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -29.912127,
+      "grid_lon": -50.291046
+    },
+    "data/external_v056/open_meteo/eolica_Conj__Chafariz_Sul_II.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.9834&longitude=-36.8879&start_date=2024-01-01&end_date=2025-12-31&hourly=wind_speed_100m%2Cwind_direction_100m%2Cwind_speed_10m%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "2e51b538c922d1434782d833120eec740c2f8fdc014bf1ac498ef52c6dfc87a5",
+      "sha256": "75f958a64cf69a579478536e68cb8f8ec0cb69fee1e9ac3a2b1080f612ae03c8",
+      "bytes": 662383,
+      "site": "Conj. Chafariz Sul II",
+      "hours": 17544,
+      "first": "2024-01-01 00:00:00",
+      "last": "2025-12-31 23:00:00",
+      "units": {
+        "wind_speed_100m": "km/h",
+        "wind_direction_100m": "°",
+        "wind_speed_10m": "km/h",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "wind_speed_100m": 1.0,
+        "wind_direction_100m": 1.0,
+        "wind_speed_10m": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -6.994727,
+      "grid_lon": -36.911407
+    },
+    "data/external_v056/open_meteo/eolica_Conj__Chafariz_Sul_I.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.9711&longitude=-36.8795&start_date=2024-01-01&end_date=2025-12-31&hourly=wind_speed_100m%2Cwind_direction_100m%2Cwind_speed_10m%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "bccada609e547551b4c9b913e0d1e4acdec05bd7681b2567329cc27374685805",
+      "sha256": "239c26e3f9a2b9048cc7704dadb0801e8e0dc3beb0d2136609dfb652dfe98ceb",
+      "bytes": 662383,
+      "site": "Conj. Chafariz Sul I",
+      "hours": 17544,
+      "first": "2024-01-01 00:00:00",
+      "last": "2025-12-31 23:00:00",
+      "units": {
+        "wind_speed_100m": "km/h",
+        "wind_direction_100m": "°",
+        "wind_speed_10m": "km/h",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "wind_speed_100m": 1.0,
+        "wind_direction_100m": 1.0,
+        "wind_speed_10m": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -6.994727,
+      "grid_lon": -36.911407
+    },
+    "data/external_v056/open_meteo/eolica_Conj__Faísa.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-3.3411&longitude=-39.2604&start_date=2024-01-01&end_date=2025-12-31&hourly=wind_speed_100m%2Cwind_direction_100m%2Cwind_speed_10m%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "628699b3682a0d3d720c612043375c45d6163f660b721542a971ef2dc0819c52",
+      "sha256": "7649eae02c185e078a646cd547f00ca72cc80dd3bd64118da8b7d5435ae44257",
+      "bytes": 653543,
+      "site": "Conj. Faísa",
+      "hours": 17544,
+      "first": "2024-01-01 00:00:00",
+      "last": "2025-12-31 23:00:00",
+      "units": {
+        "wind_speed_100m": "km/h",
+        "wind_direction_100m": "°",
+        "wind_speed_10m": "km/h",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "wind_speed_100m": 1.0,
+        "wind_direction_100m": 1.0,
+        "wind_speed_10m": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -3.3391917,
+      "grid_lon": -39.288605
+    },
+    "data/external_v056/open_meteo/eolica_Conj__Umari.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.4060&longitude=-35.7451&start_date=2024-01-01&end_date=2025-12-31&hourly=wind_speed_100m%2Cwind_direction_100m%2Cwind_speed_10m%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "cc81d2c6b012a7e26b8f862d84c38b523adfffd2b9d29aa2eb8ba355eec0eb5d",
+      "sha256": "eb42d4c3fe3315a4b8e4f2dd639a218e950529c814770ff0e4acf87d983aeaff",
+      "bytes": 662773,
+      "site": "Conj. Umari",
+      "hours": 17544,
+      "first": "2024-01-01 00:00:00",
+      "last": "2025-12-31 23:00:00",
+      "units": {
+        "wind_speed_100m": "km/h",
+        "wind_direction_100m": "°",
+        "wind_speed_10m": "km/h",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "wind_speed_100m": 1.0,
+        "wind_direction_100m": 1.0,
+        "wind_speed_10m": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -6.4323373,
+      "grid_lon": -35.758606
+    },
+    "data/external_v056/open_meteo/eolica_Conj__Asa_Branca.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.3548&longitude=-36.0034&start_date=2024-01-01&end_date=2025-12-31&hourly=wind_speed_100m%2Cwind_direction_100m%2Cwind_speed_10m%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "6113a44f93e73248c87f0690bf6b6ca55de2e9f38eb2810dfd6e774afb97d924",
+      "sha256": "8cb0edc819d447a9a4a2be1aeb62158163a9ebcc363c46d845137b456d42a28b",
+      "bytes": 663998,
+      "site": "Conj. Asa Branca",
+      "hours": 17544,
+      "first": "2024-01-01 00:00:00",
+      "last": "2025-12-31 23:00:00",
+      "units": {
+        "wind_speed_100m": "km/h",
+        "wind_direction_100m": "°",
+        "wind_speed_10m": "km/h",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "wind_speed_100m": 1.0,
+        "wind_direction_100m": 1.0,
+        "wind_speed_10m": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -5.377856,
+      "grid_lon": -35.985107
+    },
+    "data/external_v056/open_meteo/eolica_Conj__Santa_Clara.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.2612&longitude=-35.9202&start_date=2024-01-01&end_date=2025-12-31&hourly=wind_speed_100m%2Cwind_direction_100m%2Cwind_speed_10m%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "3be4ff702e5342afcc88a252a93545e6f2c34a535125f3d6c6ac9657c1b4b2b7",
+      "sha256": "4dfe0b2ee1b17d4169de17e0686e331880363e34bf6b016b4f831fab53efc0c6",
+      "bytes": 663211,
+      "site": "Conj. Santa Clara",
+      "hours": 17544,
+      "first": "2024-01-01 00:00:00",
+      "last": "2025-12-31 23:00:00",
+      "units": {
+        "wind_speed_100m": "km/h",
+        "wind_direction_100m": "°",
+        "wind_speed_10m": "km/h",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "wind_speed_100m": 1.0,
+        "wind_direction_100m": 1.0,
+        "wind_speed_10m": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -5.237258,
+      "grid_lon": -35.9256
+    },
+    "data/external_v056/open_meteo/solar_Conj__Rio_Alto.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.9661&longitude=-37.9892&start_date=2026-01-01&end_date=2026-09-30&hourly=shortwave_radiation%2Cdirect_normal_irradiance%2Ccloud_cover%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "b554417c42cb87f5a91068be63ad03ba79b2d2ecf960719612835cd0902e72ae",
+      "sha256": "9772cfeac5daaa2a14053a012d12e6372ee325f54405c70ff058e4678d504490",
+      "bytes": 241844,
+      "site": "Conj. Rio Alto",
+      "hours": 6552,
+      "first": "2026-01-01 00:00:00",
+      "last": "2026-09-30 23:00:00",
+      "units": {
+        "shortwave_radiation": "W/m²",
+        "direct_normal_irradiance": "W/m²",
+        "cloud_cover": "%",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "shortwave_radiation": 1.0,
+        "direct_normal_irradiance": 1.0,
+        "cloud_cover": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -6.994727,
+      "grid_lon": -37.9747
+    },
+    "data/external_v056/open_meteo/solar_Conj__Sol_do_Cerrado.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.3844&longitude=-43.7859&start_date=2026-01-01&end_date=2026-09-30&hourly=shortwave_radiation%2Cdirect_normal_irradiance%2Ccloud_cover%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "56347a661cafe48a22e60cc37c40854b403e576961c406d1c5eac8df39c3883d",
+      "sha256": "1dc3b2c363048673bf17fbf8489ebb9dabb7d54a2e8489bff9f0af40f0bea804",
+      "bytes": 240844,
+      "site": "Conj. Sol do Cerrado",
+      "hours": 6552,
+      "first": "2026-01-01 00:00:00",
+      "last": "2026-09-30 23:00:00",
+      "units": {
+        "shortwave_radiation": "W/m²",
+        "direct_normal_irradiance": "W/m²",
+        "cloud_cover": "%",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "shortwave_radiation": 1.0,
+        "direct_normal_irradiance": 1.0,
+        "cloud_cover": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -15.360281,
+      "grid_lon": -43.818024
+    },
+    "data/external_v056/open_meteo/solar_Conj__Nova_Olinda.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.1942&longitude=-42.5569&start_date=2026-01-01&end_date=2026-09-30&hourly=shortwave_radiation%2Cdirect_normal_irradiance%2Ccloud_cover%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "8fd231a1e9654f81f222953bef91fd330bb633586a0a3e3b3242079e7873742f",
+      "sha256": "8e37ac0f4a63a6405fc53d4905fb95951996a4aa79773488d9584062ee510601",
+      "bytes": 240682,
+      "site": "Conj. Nova Olinda",
+      "hours": 6552,
+      "first": "2026-01-01 00:00:00",
+      "last": "2026-09-30 23:00:00",
+      "units": {
+        "shortwave_radiation": "W/m²",
+        "direct_normal_irradiance": "W/m²",
+        "cloud_cover": "%",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "shortwave_radiation": 1.0,
+        "direct_normal_irradiance": 1.0,
+        "cloud_cover": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -8.189806,
+      "grid_lon": -42.53427
+    },
+    "data/external_v056/open_meteo/solar_Conj__Guaimbê.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.8938&longitude=-49.8637&start_date=2026-01-01&end_date=2026-09-30&hourly=shortwave_radiation%2Cdirect_normal_irradiance%2Ccloud_cover%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "f006233711a51b2ee5fc9298315c7922a0bf0383c3ba12a7526fb760bf64394f",
+      "sha256": "ac95de88737b381b690bd207f6b2ea64ff496fc8f06971e48302e75740d5b443",
+      "bytes": 240575,
+      "site": "Conj. Guaimbê",
+      "hours": 6552,
+      "first": "2026-01-01 00:00:00",
+      "last": "2026-09-30 23:00:00",
+      "units": {
+        "shortwave_radiation": "W/m²",
+        "direct_normal_irradiance": "W/m²",
+        "cloud_cover": "%",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "shortwave_radiation": 1.0,
+        "direct_normal_irradiance": 1.0,
+        "cloud_cover": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -21.898067,
+      "grid_lon": -49.85611
+    },
+    "data/external_v056/open_meteo/solar_Conj__Futura.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.6608&longitude=-40.6860&start_date=2026-01-01&end_date=2026-09-30&hourly=shortwave_radiation%2Cdirect_normal_irradiance%2Ccloud_cover%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "abe7f23e40891283d2e735876bf807750cdd1e21e7733c57a62fcd119f1eb964",
+      "sha256": "058ddd42a141de22c892a20f9bfd24c24518098c2e74749fe7c62da8c24b7df6",
+      "bytes": 241013,
+      "site": "Conj. Futura",
+      "hours": 6552,
+      "first": "2026-01-01 00:00:00",
+      "last": "2026-09-30 23:00:00",
+      "units": {
+        "shortwave_radiation": "W/m²",
+        "direct_normal_irradiance": "W/m²",
+        "cloud_cover": "%",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "shortwave_radiation": 1.0,
+        "direct_normal_irradiance": 1.0,
+        "cloud_cover": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -9.66608,
+      "grid_lon": -40.723602
+    },
+    "data/external_v056/open_meteo/solar_Conj__Banabuiú.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.3231&longitude=-38.8300&start_date=2026-01-01&end_date=2026-09-30&hourly=shortwave_radiation%2Cdirect_normal_irradiance%2Ccloud_cover%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "f9a966fa8bcafe8249c53df8598225717d000bb9228375a7cd54fcbdb02ca346",
+      "sha256": "c3085100f1fa59a3e93b7a09870138c6f524c8cdef5767567214eea595217902",
+      "bytes": 242086,
+      "site": "Conj. Banabuiú",
+      "hours": 6552,
+      "first": "2026-01-01 00:00:00",
+      "last": "2026-09-30 23:00:00",
+      "units": {
+        "shortwave_radiation": "W/m²",
+        "direct_normal_irradiance": "W/m²",
+        "cloud_cover": "%",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "shortwave_radiation": 1.0,
+        "direct_normal_irradiance": 1.0,
+        "cloud_cover": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -5.3075566,
+      "grid_lon": -38.85855
+    },
+    "data/external_v056/open_meteo/solar_Conj__Pirapora_2.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-17.4056&longitude=-44.9225&start_date=2026-01-01&end_date=2026-09-30&hourly=shortwave_radiation%2Cdirect_normal_irradiance%2Ccloud_cover%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "4aade9f8b9d8880924ae8e863f185e9c9798563228ddd90597546dae5ee2d9cf",
+      "sha256": "5bd494da922e1c2ec18bbc9401278d7cb198e7215db6ad03456161e5ea50fa22",
+      "bytes": 240829,
+      "site": "Conj. Pirapora 2",
+      "hours": 6552,
+      "first": "2026-01-01 00:00:00",
+      "last": "2026-09-30 23:00:00",
+      "units": {
+        "shortwave_radiation": "W/m²",
+        "direct_normal_irradiance": "W/m²",
+        "cloud_cover": "%",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "shortwave_radiation": 1.0,
+        "direct_normal_irradiance": 1.0,
+        "cloud_cover": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -17.398947,
+      "grid_lon": -44.956604
+    },
+    "data/external_v056/open_meteo/solar_Conj__Lavras.json": {
+      "source": "https://archive-api.open-meteo.com/v1/archive?latitude=-3.7917&longitude=-38.9328&start_date=2026-01-01&end_date=2026-09-30&hourly=shortwave_radiation%2Cdirect_normal_irradiance%2Ccloud_cover%2Ctemperature_2m&timezone=America%2FSao_Paulo",
+      "prior_sha256": "05a3828fefbd6812a2cdc000b22ea5a2e29e4de09fe7ce7b31348e1a7f9c58db",
+      "sha256": "da815a9757f08332443b70f5f3e90cccf0ef439f48bba6fb2d0e67e9ccd4c8ea",
+      "bytes": 242206,
+      "site": "Conj. Lavras",
+      "hours": 6552,
+      "first": "2026-01-01 00:00:00",
+      "last": "2026-09-30 23:00:00",
+      "units": {
+        "shortwave_radiation": "W/m²",
+        "direct_normal_irradiance": "W/m²",
+        "cloud_cover": "%",
+        "temperature_2m": "°C"
+      },
+      "coverage": {
+        "shortwave_radiation": 1.0,
+        "direct_normal_irradiance": 1.0,
+        "cloud_cover": 1.0,
+        "temperature_2m": 1.0
+      },
+      "calendar_tz": "America/Sao_Paulo",
+      "grid_lat": -3.8312829,
+      "grid_lon": -38.92685
+    },
+    "data/external_v054/ons_fator_2026/FATOR_CAPACIDADE-2_2026_09.csv": {
+      "source": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/fator_capacidade_2_di/FATOR_CAPACIDADE-2_2026_09.csv",
+      "prior_sha256": "b6775b93254f99eec3c462919fce99083006d8b04c1e4301d3b159fd68bc7ec7",
+      "sha256": "eed6cfc0d8669a834e5a87da7cd67254834391329cbd2e40c0d6462348a6bd5d",
+      "bytes": 40832912,
+      "units": "MW",
+      "hours": 720,
+      "first": "2026-09-01 00:00:00",
+      "last": "2026-09-30 23:00:00",
+      "coverage": {
+        "Conj. Rio Alto": 1.0,
+        "Conj. Sol do Cerrado": 1.0,
+        "Conj. Nova Olinda": 1.0,
+        "Conj. Guaimbê": 1.0,
+        "Conj. Futura": 1.0,
+        "Conj. Banabuiú": 1.0,
+        "Conj. Pirapora 2": 1.0,
+        "Conj. Lavras": 1.0
+      }
+    }
+  }
+}
