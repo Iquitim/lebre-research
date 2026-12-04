@@ -1,2 +1,4 @@
-preds/
-__pycache__/
+/preds/
+/FINAL_RESULTADO.json
+/FINAL_RESULTADO_ADENDO02.json
+/__pycache__/
