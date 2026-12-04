@@ -9,9 +9,13 @@ Ambiente da execução: Linux, Python 3.12.16, NumPy 2.3.5, pandas 2.2.3; uma th
 d=experiments/LEBRE-V0.56-VAL-04
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python "$d/test04.py"
-python "$d/run04.py" verify
-# Necessita diretório results/ ausente nesta cópia de trabalho:
-python "$d/run04.py" run
+python "$d/schema_gb.py" verify
+# Replays em cópia sem partial/ e results/:
+python "$d/stage.py" bdg2
+python "$d/schema_gb.py" camels_gb
+python "$d/schema_gb.py" compose
 ```
 
-Para reconstruir somente a seleção, sem prever: `python "$d/cohort04.py" > /tmp/val04-cohort.json` e compare com a coorte congelada. Os intervalos estatísticos são condicionais ao desenho registrado, inclusive nas bacias correlacionadas. A ausência controlada foi aplicada nos três modelos sobre os mesmos eventos; represente-a como um ensaio de estresse, não como falta natural.
+Para reconstruir somente a seleção, sem prever: `python "$d/schema_gb.py" cohort > /tmp/val04-cohort.json` e compare com a coorte congelada. Os intervalos estatísticos são condicionais ao desenho registrado, inclusive nas bacias correlacionadas. A ausência controlada foi aplicada nos três modelos sobre os mesmos eventos; represente-a como um ensaio de estresse, não como falta natural.
+
+Para checar os resultados arquivados sem dados brutos: `python "$d/verificar04.py"`. Isso verifica hashes, pontos, reamostragem de estresse por site, cauda e decisão. Os intervalos temporais do MSE exigem o replay.
