@@ -1,0 +1,53 @@
+zero
+v0.55 MAE 6.498 MAE60 7.965 worst 38.403 recovery 25.0 censored 11 rebases 0 lag 58540636974399.7 maxM1 2.0 cost/A 1.0
+D4 MAE 6.535 MAE60 7.904 worst 50.285 recovery 25.0 censored 8 rebases 0 lag 58540636974399.7 maxM1 2804.152 cost/A 1.054
+D4-clip MAE 6.498 MAE60 7.854 worst 38.403 recovery 25.0 censored 6 rebases 0 lag 58540636974399.7 maxM1 2.0 cost/A 1.059
+D4-G MAE 5.315 MAE60 7.922 worst 38.403 recovery 25.0 censored 0 rebases 40 lag 16.0 maxM1 2.0 cost/A 1.199
+near_zero
+v0.55 MAE 6.426 MAE60 7.866 worst 38.403 recovery 25.0 censored 11 rebases 0 lag 58540636974299.69 maxM1 2.0 cost/A 1.0
+D4 MAE 6.904 MAE60 8.905 worst 29740853112939.5 recovery 36.5 censored 14 rebases 0 lag 58540636974299.69 maxM1 87219808660272.64 cost/A 1.0
+D4-clip MAE 6.549 MAE60 7.842 worst 38.403 recovery 25.5 censored 12 rebases 0 lag 58540636974299.69 maxM1 2.0 cost/A 1.002
+D4-G MAE 5.333 MAE60 7.798 worst 38.403 recovery 25.0 censored 0 rebases 40 lag 16.0 maxM1 2.0 cost/A 1.199
+quarantine
+v0.55 MAE 6.467 MAE60 7.955 worst 38.403 recovery 25.0 censored 9 rebases 0 lag 58540636974399.7 maxM1 2.0 cost/A 1.0
+D4 MAE 6.574 MAE60 7.959 worst 38.403 recovery 25.0 censored 9 rebases 0 lag 58540636974399.7 maxM1 746.388 cost/A 1.046
+D4-clip MAE 6.467 MAE60 7.955 worst 38.403 recovery 25.0 censored 6 rebases 0 lag 58540636974399.7 maxM1 2.0 cost/A 1.051
+D4-G MAE 5.338 MAE60 7.955 worst 38.403 recovery 25.0 censored 0 rebases 40 lag 16.0 maxM1 2.0 cost/A 1.204
+spike
+v0.55 MAE 4.314 MAE60 13.506 worst 337.62 recovery 26.5 censored 20 rebases 0 lag 162.47 maxM1 2.0 cost/A 1.0
+D4 MAE 5.365 MAE60 14.347 worst 475.782 recovery 201.0 censored 37 rebases 0 lag 162.47 maxM1 90.289 cost/A 1.109
+D4-clip MAE 3.954 MAE60 14.09 worst 337.62 recovery 201.0 censored 35 rebases 0 lag 162.47 maxM1 2.0 cost/A 1.112
+D4-G MAE 3.773 MAE60 13.648 worst 337.62 recovery 201.0 censored 34 rebases 0 lag 16.0 maxM1 2.0 cost/A 1.12
+regime
+v0.55 MAE 8.426 MAE60 15.345 worst 72.557 recovery 66.0 censored 19 rebases 0 lag 48.421 maxM1 2.0 cost/A 1.0
+D4 MAE 6.325 MAE60 14.057 worst 76.122 recovery 43.0 censored 19 rebases 0 lag 48.421 maxM1 10.576 cost/A 1.106
+D4-clip MAE 6.213 MAE60 13.858 worst 72.557 recovery 43.0 censored 19 rebases 0 lag 48.421 maxM1 2.0 cost/A 1.108
+D4-G MAE 5.918 MAE60 13.956 worst 72.557 recovery 40.5 censored 19 rebases 13 lag 16.0 maxM1 2.0 cost/A 1.117
+stable
+v0.55 MAE 2.969 MAE60 5.668 worst 29.559 recovery 24.0 censored 20 rebases 0 lag 17.481 maxM1 2.0 cost/A 1.0
+D4 MAE 2.164 MAE60 5.668 worst 29.559 recovery 24.0 censored 6 rebases 0 lag 17.481 maxM1 4.404 cost/A 1.104
+D4-clip MAE 2.175 MAE60 5.668 worst 29.559 recovery 24.0 censored 6 rebases 0 lag 17.481 maxM1 2.0 cost/A 1.107
+D4-G MAE 2.175 MAE60 5.668 worst 29.559 recovery 24.0 censored 6 rebases 0 lag 16.0 maxM1 2.0 cost/A 1.115
+medidor.jsonl 1
+v0.55 geo MSE/A 1.0 worse n 0 max 1.0 cost/A 1.0
+D4 geo MSE/A 255.02714738684537 worse n 1 max 255.02714738684531 cost/A 0.8354328180112639
+D4-clip geo MSE/A 0.9591168719697709 worse n 0 max 0.9591168719697709 cost/A 0.8482455104738065
+D4-G geo MSE/A 1.023946627036217 worse n 1 max 1.023946627036217 cost/A 1.0781111485801667
+bacias.jsonl 20
+v0.55 geo MSE/A 1.0 worse n 0 max 1.0 cost/A 1.0
+D4 geo MSE/A 0.8996489749548137 worse n 3 max 1.1873832846851535 cost/A 1.0448492811293764
+D4-clip geo MSE/A 0.9217540635527535 worse n 4 max 1.1028311366909893 cost/A 1.049537228328566
+D4-G geo MSE/A 0.9255094008606286 worse n 3 max 1.0552049643647703 cost/A 1.0682632992019472
+predios.jsonl 30
+v0.55 geo MSE/A 1.0 worse n 0 max 1.0 cost/A 1.0
+D4 geo MSE/A 1.200281430679214 worse n 14 max 255.02714738684531 cost/A 1.0302648765699265
+D4-clip geo MSE/A 0.9972404204619181 worse n 14 max 1.0346299062906454 cost/A 1.0585878933527009
+D4-G geo MSE/A 1.0067229811938379 worse n 14 max 1.2142660137444798 cost/A 1.0746090815162193
+bacias.jsonl D4 v0.55 20 0.89965 [0.8475  0.95307]
+bacias.jsonl D4-clip v0.55 20 0.92175 [0.88195 0.96307]
+bacias.jsonl D4-G v0.55 20 0.92551 [0.88975 0.95984]
+bacias.jsonl D4-G D4-clip 20 1.00407 [0.9862  1.02376]
+predios.jsonl D4 v0.55 30 1.20028 [0.99297 1.74263]
+predios.jsonl D4-clip v0.55 30 0.99724 [0.99034 1.00368]
+predios.jsonl D4-G v0.55 30 1.00672 [0.99529 1.02268]
+predios.jsonl D4-G D4-clip 30 1.00951 [0.99878 1.02801]
