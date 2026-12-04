@@ -1,0 +1,5 @@
+# Notas da rodada única
+- Adendo e insumos congelados em 2ba5628ca641692a49e1446abab420b123aa5f50. Pré-voo: 58/58 hashes aprovados (41 históricos e 17 atualizados). Os 16 JSONs meteorológicos e as oito usinas solares em setembro tiveram 100% de cobertura horária nas checagens de esquema.
+- Uma execução das 93 séries (372 trajetórias). A etapa de relatório histórico falhou na janela curta; [errata](ERRATA_RELATORIO_EDICAO03.md) registrada em 89fb740ac3ae8f0317ecc0011420e12575f3d1a7 antes de completar a análise. Os hashes dos artefatos da primeira execução foram conferidos. Nenhuma previsão foi refeita.
+- O console registrou RuntimeWarning de overflow em razão escalar de perda limitada e de overflow/divisão inválida nos acumuladores de correlação do núcleo. A contagem de emissões do console não representa o número de ocorrências. A verificação adicional contou zero previsões não finitas. A razão 0/0 da janela curta também emitiu aviso.
+- A reprovação por pico ocorreu em um medidor BDG2. **Essa família usou os arquivos com hashes originais**; os 17 arquivos substituídos só afetam as famílias eólica/solar. A nova edição não explica o critério reprovado.
