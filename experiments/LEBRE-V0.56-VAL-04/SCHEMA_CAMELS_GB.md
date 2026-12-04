@@ -1,0 +1,2 @@
+# Nota de schema anterior às previsões de CAMELS-GB
+O campo da chuva diária do CSV oficial de CAMELS-GB v1 é `precipitation`, não `rainfall` (rótulo usado no carregador genérico). O adaptador apenas aplica o nome original ao campo de chuva já prescrito em PREREG.md, sem trocar fonte, unidade, janela, critérios, coorte pré-registrada, estatística ou arquitetura. Nenhum alvo britânico foi previsto antes dessa correção; o replay BDG2 e seus hashes continuam idênticos. Para reproduzir a etapa hidrográfica/integral, use `schema_gb.py` em vez do executável genérico.
