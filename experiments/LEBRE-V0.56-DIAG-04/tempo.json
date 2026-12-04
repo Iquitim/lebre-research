@@ -1,0 +1,165 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "data": [
+    {
+      "rep": 0,
+      "variant": "D4",
+      "us_step": 235.62364433333332
+    },
+    {
+      "rep": 0,
+      "variant": "D4-clip",
+      "us_step": 245.87792000000002
+    },
+    {
+      "rep": 0,
+      "variant": "D4-G",
+      "us_step": 280.11689033333334
+    },
+    {
+      "rep": 0,
+      "variant": "v0.55",
+      "us_step": 253.52608833333335
+    },
+    {
+      "rep": 1,
+      "variant": "D4",
+      "us_step": 246.64744266666668
+    },
+    {
+      "rep": 1,
+      "variant": "v0.55",
+      "us_step": 198.429883
+    },
+    {
+      "rep": 1,
+      "variant": "D4-clip",
+      "us_step": 236.05033333333336
+    },
+    {
+      "rep": 1,
+      "variant": "D4-G",
+      "us_step": 255.7380016666667
+    },
+    {
+      "rep": 2,
+      "variant": "D4-clip",
+      "us_step": 221.073297
+    },
+    {
+      "rep": 2,
+      "variant": "D4-G",
+      "us_step": 235.76481099999998
+    },
+    {
+      "rep": 2,
+      "variant": "v0.55",
+      "us_step": 246.76363899999998
+    },
+    {
+      "rep": 2,
+      "variant": "D4",
+      "us_step": 227.47155266666667
+    },
+    {
+      "rep": 3,
+      "variant": "D4-G",
+      "us_step": 227.69997266666667
+    },
+    {
+      "rep": 3,
+      "variant": "D4",
+      "us_step": 265.66664133333336
+    },
+    {
+      "rep": 3,
+      "variant": "v0.55",
+      "us_step": 221.90595233333332
+    },
+    {
+      "rep": 3,
+      "variant": "D4-clip",
+      "us_step": 215.76901166666667
+    },
+    {
+      "rep": 4,
+      "variant": "D4",
+      "us_step": 264.94709166666667
+    },
+    {
+      "rep": 4,
+      "variant": "v0.55",
+      "us_step": 208.05866366666666
+    },
+    {
+      "rep": 4,
+      "variant": "D4-G",
+      "us_step": 231.07845066666667
+    },
+    {
+      "rep": 4,
+      "variant": "D4-clip",
+      "us_step": 254.73902166666667
+    },
+    {
+      "rep": 5,
+      "variant": "D4-clip",
+      "us_step": 238.02356
+    },
+    {
+      "rep": 5,
+      "variant": "D4-G",
+      "us_step": 229.79924
+    },
+    {
+      "rep": 5,
+      "variant": "D4",
+      "us_step": 247.78022066666665
+    },
+    {
+      "rep": 5,
+      "variant": "v0.55",
+      "us_step": 235.98595066666667
+    },
+    {
+      "rep": 6,
+      "variant": "D4-clip",
+      "us_step": 237.84386233333333
+    },
+    {
+      "rep": 6,
+      "variant": "D4",
+      "us_step": 252.70520333333334
+    },
+    {
+      "rep": 6,
+      "variant": "D4-G",
+      "us_step": 238.902592
+    },
+    {
+      "rep": 6,
+      "variant": "v0.55",
+      "us_step": 219.30766699999998
+    },
+    {
+      "rep": 7,
+      "variant": "D4-G",
+      "us_step": 247.60338099999998
+    },
+    {
+      "rep": 7,
+      "variant": "D4",
+      "us_step": 211.55438266666667
+    },
+    {
+      "rep": 7,
+      "variant": "v0.55",
+      "us_step": 215.6205776666667
+    },
+    {
+      "rep": 7,
+      "variant": "D4-clip",
+      "us_step": 257.675043
+    }
+  ]
+}
