@@ -1,0 +1,96 @@
+{
+  "families": {
+    "camels_gb": {
+      "n": 30,
+      "active": 0,
+      "comparisons": {
+        "v0.55": {
+          "ratio": 0.9231899172746904,
+          "ic95": [
+            0.915826793045588,
+            0.9308515246167707
+          ]
+        },
+        "D4-clip": {
+          "ratio": 1.0,
+          "ic95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "bdg2": {
+      "n": 60,
+      "active": 1245,
+      "comparisons": {
+        "v0.55": {
+          "ratio": 0.9964451658792793,
+          "ic95": [
+            0.9921200673500514,
+            1.0008117875004594
+          ]
+        },
+        "D4-clip": {
+          "ratio": 1.0000308480537459,
+          "ic95": [
+            0.9999454275355433,
+            1.000054405876197
+          ]
+        }
+      }
+    }
+  },
+  "normal_restart": {
+    "meters": 29,
+    "sites": 6,
+    "events": 167,
+    "worst": {
+      "id": "chilledwater:Peacock_lodging_Wes",
+      "step": 11005,
+      "peaks": [
+        54.191701027123486,
+        77.0466879218944,
+        77.0466879218944
+      ],
+      "ratio": 1.4217433013097664,
+      "natural_gap": false
+    },
+    "exceed": 0,
+    "with_natural_gap": 17
+  },
+  "missing_stress": {
+    "meters": 21,
+    "sites": 5,
+    "events": 52,
+    "worst": {
+      "id": "chilledwater:Bull_education_Tracey",
+      "step": 8414,
+      "mae6": [
+        278.70395292215505,
+        365.93555232635725,
+        365.93555232635725
+      ],
+      "peaks": [
+        761.3347017413637,
+        998.0743393890239,
+        998.0743393890239
+      ],
+      "ratio": 1.3109534310023925
+    },
+    "exceed": 0,
+    "mae6_ratio_D4": 0.9994131356748882,
+    "mae6_ratio_v055": 1.0067209019601735,
+    "mae6_D4_upper95": 1.0132323518594317
+  },
+  "criteria": {
+    "finite": true,
+    "noninferiority": true,
+    "natural_coverage": true,
+    "natural_tail": true,
+    "missing_coverage": true,
+    "missing_mae": true,
+    "missing_tail": true
+  },
+  "passes": true
+}
