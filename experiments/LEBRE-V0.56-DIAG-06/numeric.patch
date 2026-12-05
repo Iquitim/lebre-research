@@ -1,0 +1,87 @@
+--- a/lebre056/_core.py
++++ b/lebre056/_core.py
+@@ -15,6 +15,38 @@
+ 
+ from ._engine import ChangeEngine
+ from ._memory import Memory, MemoryW
++
++def bounded_square(err, bound):
++    a, b = abs(float(err)), float(bound)
++    if not math.isfinite(a) or not math.isfinite(b) or b <= 0.0:
++        # Invalid internal scales are not evidence that a challenger won.
++        return 1.0
++    if a >= b:
++        return 1.0
++    n, d = a*a, b*b
++    return n/d if d > 0.0 and math.isfinite(d) and (n > 0.0 or a == 0.0) else (a/b)**2
++
++
++def stable_screen_ratio(xy, xx, yy):
++    # Preserve ordinary arithmetic; only recompute at nonrepresentable intermediates.
++    xy, xx, yy = np.broadcast_arrays(xy, xx, yy)
++    with np.errstate(over="ignore", under="ignore", invalid="ignore", divide="ignore"):
++        n = xy ** 2
++        d = xx * yy + 1e-12
++        out = np.array(n / d, copy=True)
++    bad = ~(np.isfinite(n) & np.isfinite(d) & np.isfinite(out) & (xx >= 0) & (yy >= 0))
++    for index in zip(*np.nonzero(np.atleast_1d(bad))):
++        i = index if out.ndim else ()
++        a,b,c = float(xy[i]),float(xx[i]),float(yy[i])
++        if not (math.isfinite(a) and math.isfinite(b) and math.isfinite(c) and b >= 0 and c >= 0):
++            out[i] = 0.0
++            continue
++        root = math.hypot(math.sqrt(b)*math.sqrt(c), 1e-6)
++        r = a/root
++        r2 = r*r
++        out[i] = r2 if math.isfinite(r2) else 0.0
++    return out.item() if out.ndim == 0 else out
++
+ 
+ POLES = (0.8, 0.95)
+ BANDS = ((1, 1), (2, 3), (4, 7), (8, 15), (16, 31))
+@@ -341,12 +373,12 @@
+         k = SCREEN_W / (2 - SCREEN_W)
+         if key[0] == "split":
+             st = self.sp.get(key)
+-            return 0.0 if st is None else st[0] ** 2 / (st[1] * st[2] + 1e-12) / k
++            return 0.0 if st is None else stable_screen_ratio(*st) / k
+         if key[0] == "in":
+             i = key[1]
+-            c2 = self.sc_xy[:, i] ** 2 / (self.sc_xx[:, i] * self.sc_yy[i] + 1e-12)
++            c2 = stable_screen_ratio(self.sc_xy[:, i], self.sc_xx[:, i], self.sc_yy[i])
+         else:
+-            c2 = self.sr_xy ** 2 / (self.sr_xx * self.sr_yy + 1e-12)
++            c2 = stable_screen_ratio(self.sr_xy, self.sr_xx, self.sr_yy)
+         return float(c2.sum()) / k
+ 
+     # ---------------- lifecycle
+--- a/lebre056/anchored.py
++++ b/lebre056/anchored.py
+@@ -93,6 +93,7 @@
+   a escala passa a ser a de uma passada.
+ """
+ import math
++from ._core import bounded_square
+ 
+ import numpy as np
+ 
+@@ -279,16 +280,16 @@
+                 floor = floor_p
+             B = CLIP_K * max(self.sigr, floor)
+             self.fp["control"] += 8
+-            lf = min(er * er / (B * B), 1.0)
++            lf = bounded_square(er, B)
+             res = y - s
+             res_ref = y - ref if (self.SLOW or self.REF_CORE or self.REF_SPLIT) else res   # resíduo da referência dos testes
+             refs = self._refs if self.REF_SPLIT else None
+             if learn:
+                 for j, (ex, g, back) in enumerate(zip(self.engine.slots, outs, rrs)):
+                     ex.k += 1
+-                    lfx = lf if refs is None else min((y - refs[j]) ** 2 / (B * B), 1.0)
++                    lfx = lf if refs is None else bounded_square(y - refs[j], B)
+                     if ex.k > CHAL_WARM or not ex.add_key:
+-                        ex.observe(lfx - min((y - g) ** 2 / (B * B), 1.0) - ex.eps)
++                        ex.observe(lfx - bounded_square(y - g, B) - ex.eps)
+                     if ex.add_key:                                   # RLS on the residual the change would explain
+                         rr = (res_ref if refs is None else y - refs[j]) + back
+                         if ex.add_key[0] == "in" and ex.k <= PEAK_UNTIL:
