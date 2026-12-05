@@ -1,0 +1,253 @@
+{
+  "meters_audited": 351,
+  "meters_replayed": 180,
+  "n_pred": 9495792,
+  "pulse": {
+    "events": 166,
+    "meters": 46,
+    "sites": 10,
+    "ratio_D4": 1.0559324030715014,
+    "ratio_v055": 1.1188872385139002,
+    "upper95": 1.0597570425187366,
+    "improved": 48,
+    "worsened": 8,
+    "equal": 110,
+    "changed": 57,
+    "per_site": {
+      "Bobcat": {
+        "events": 2,
+        "ratio_D4": 0.9767026403150578,
+        "leave_one_out_ratio": 1.0559335315919636
+      },
+      "Bull": {
+        "events": 17,
+        "ratio_D4": 0.801998217631062,
+        "leave_one_out_ratio": 1.05605964384507
+      },
+      "Cockatoo": {
+        "events": 1,
+        "ratio_D4": 1.0,
+        "leave_one_out_ratio": 1.055933640141615
+      },
+      "Crow": {
+        "events": 2,
+        "ratio_D4": 1.0,
+        "leave_one_out_ratio": 1.0559334511482135
+      },
+      "Eagle": {
+        "events": 20,
+        "ratio_D4": 1.060464920548441,
+        "leave_one_out_ratio": 0.6410358142515235
+      },
+      "Fox": {
+        "events": 8,
+        "ratio_D4": 0.9941520727250132,
+        "leave_one_out_ratio": 1.0561061124973503
+      },
+      "Hog": {
+        "events": 53,
+        "ratio_D4": 0.40761288295702497,
+        "leave_one_out_ratio": 1.057363458553787
+      },
+      "Moose": {
+        "events": 18,
+        "ratio_D4": 0.41707309163026873,
+        "leave_one_out_ratio": 1.0580649515238525
+      },
+      "Panther": {
+        "events": 1,
+        "ratio_D4": 1.0,
+        "leave_one_out_ratio": 1.0559331727078993
+      },
+      "Peacock": {
+        "events": 44,
+        "ratio_D4": 0.7272671956370521,
+        "leave_one_out_ratio": 1.0565591935833376
+      }
+    }
+  },
+  "sustained": {
+    "events": 306,
+    "meters": 130,
+    "sites": 9,
+    "ratio_D4": 0.9988959003549746,
+    "ratio_v055": 0.9187780933024767,
+    "upper95": 1.0001615514675157,
+    "improved": 64,
+    "worsened": 72,
+    "equal": 170,
+    "changed": 137,
+    "per_site": {
+      "Bobcat": {
+        "events": 10,
+        "ratio_D4": 0.9972841837531137,
+        "leave_one_out_ratio": 0.9988960054530813
+      },
+      "Bull": {
+        "events": 23,
+        "ratio_D4": 1.0120125058812757,
+        "leave_one_out_ratio": 0.9988931629555021
+      },
+      "Cockatoo": {
+        "events": 6,
+        "ratio_D4": 0.998119962428075,
+        "leave_one_out_ratio": 0.9988959200925212
+      },
+      "Eagle": {
+        "events": 122,
+        "ratio_D4": 0.9988885891585816,
+        "leave_one_out_ratio": 0.9995152180345894
+      },
+      "Fox": {
+        "events": 61,
+        "ratio_D4": 0.9994556759451901,
+        "leave_one_out_ratio": 0.9988901875003021
+      },
+      "Hog": {
+        "events": 56,
+        "ratio_D4": 0.9976930300475355,
+        "leave_one_out_ratio": 0.9988969637931358
+      },
+      "Moose": {
+        "events": 13,
+        "ratio_D4": 0.9941273064007418,
+        "leave_one_out_ratio": 0.99889701399941
+      },
+      "Panther": {
+        "events": 4,
+        "ratio_D4": 1.0,
+        "leave_one_out_ratio": 0.9988958927028502
+      },
+      "Peacock": {
+        "events": 11,
+        "ratio_D4": 1.0068334137797257,
+        "leave_one_out_ratio": 0.9988947732112937
+      }
+    }
+  },
+  "masked": {
+    "events": 306,
+    "meters": 130,
+    "sites": 9,
+    "ratio_D4": 1.0188242709802264,
+    "ratio_v055": 1.0033834849056082,
+    "upper95": 1.0190213365386342,
+    "improved": 57,
+    "worsened": 80,
+    "equal": 169,
+    "changed": 137,
+    "per_site": {
+      "Bobcat": {
+        "events": 10,
+        "ratio_D4": 1.001289470275666,
+        "leave_one_out_ratio": 1.018825394512087
+      },
+      "Bull": {
+        "events": 23,
+        "ratio_D4": 1.2203695544770106,
+        "leave_one_out_ratio": 1.0187941021902998
+      },
+      "Cockatoo": {
+        "events": 6,
+        "ratio_D4": 1.0994716314771795,
+        "leave_one_out_ratio": 1.0188223010052484
+      },
+      "Eagle": {
+        "events": 122,
+        "ratio_D4": 1.018945722013034,
+        "leave_one_out_ratio": 1.007985497273674
+      },
+      "Fox": {
+        "events": 61,
+        "ratio_D4": 1.0065627874908025,
+        "leave_one_out_ratio": 1.0189414771482201
+      },
+      "Hog": {
+        "events": 56,
+        "ratio_D4": 0.9946200396065475,
+        "leave_one_out_ratio": 1.0188482400859886
+      },
+      "Moose": {
+        "events": 13,
+        "ratio_D4": 0.9907995123966348,
+        "leave_one_out_ratio": 1.0188306702007832
+      },
+      "Panther": {
+        "events": 4,
+        "ratio_D4": 1.0,
+        "leave_one_out_ratio": 1.0188244406936864
+      },
+      "Peacock": {
+        "events": 11,
+        "ratio_D4": 0.9883563887730139,
+        "leave_one_out_ratio": 1.018828778334116
+      }
+    }
+  },
+  "natural_tail": {
+    "events": 1220,
+    "changed": 545,
+    "worst_D4": {
+      "id": "steam:Hog_education_Odell",
+      "site": "Hog",
+      "t": 6430,
+      "ratio": 1.3825595197965739
+    },
+    "exceed_D4": 0,
+    "worst_grad": {
+      "id": "hotwater:Eagle_office_Francis",
+      "site": "Eagle",
+      "t": 15569,
+      "ratio": 1.436202119947615
+    },
+    "exceed_grad": 0
+  },
+  "masked_tail": {
+    "events": 306,
+    "changed": 137,
+    "worst_D4": {
+      "id": "chilledwater:Eagle_office_Norbert",
+      "site": "Eagle",
+      "t": 5393,
+      "ratio": 2.9970855515669594
+    },
+    "exceed_D4": 2,
+    "worst_grad": {
+      "id": "chilledwater:Eagle_office_Norbert",
+      "site": "Eagle",
+      "t": 5393,
+      "ratio": 2.2400897643813815
+    },
+    "exceed_grad": 1
+  },
+  "natural_with_gap": {
+    "events": 124,
+    "changed": 65,
+    "worst_D4": {
+      "id": "hotwater:Eagle_public_Ola",
+      "site": "Eagle",
+      "t": 5852,
+      "ratio": 1.189908570342251
+    },
+    "exceed_D4": 0,
+    "worst_grad": {
+      "id": "hotwater:Eagle_public_Ola",
+      "site": "Eagle",
+      "t": 5852,
+      "ratio": 1.189908570342251
+    },
+    "exceed_grad": 0
+  },
+  "criteria": {
+    "pulse_coverage": true,
+    "pulse_benefit": false,
+    "sustained_coverage": true,
+    "sustained_mae": true,
+    "masked_coverage": true,
+    "masked_mae": true,
+    "natural_tail": true,
+    "masked_tail": false,
+    "finite": true
+  },
+  "passes": false
+}
