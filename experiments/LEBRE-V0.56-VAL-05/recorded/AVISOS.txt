@@ -1,0 +1,4 @@
+      1 lebre056/_core.py:349: RuntimeWarning: invalid value encountered in divide
+      1 lebre056/_core.py:349: RuntimeWarning: overflow encountered in multiply
+      1 lebre056/_core.py:349: RuntimeWarning: overflow encountered in square
+      2 lebre056/anchored.py:282: RuntimeWarning: overflow encountered in scalar divide
