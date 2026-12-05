@@ -1,0 +1,115 @@
+{
+  "chilledwater:Eagle_food_Jennifer": {
+    "warnings_before": {
+      "anchored.py: overflow encountered in scalar divide": 2
+    },
+    "warnings_after": {},
+    "changed_forecasts": [
+      0,
+      0,
+      0
+    ],
+    "max_delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mse_before": [
+      336274244.9430907,
+      335143587.21603477,
+      335036757.1094084
+    ],
+    "mse_after": [
+      336274244.9430907,
+      335143587.21603477,
+      335036757.1094084
+    ],
+    "equal_structures": true,
+    "equal_structure_events": true
+  },
+  "chilledwater:Eagle_office_Yadira": {
+    "warnings_before": {
+      "anchored.py: overflow encountered in scalar divide": 2
+    },
+    "warnings_after": {},
+    "changed_forecasts": [
+      0,
+      0,
+      0
+    ],
+    "max_delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mse_before": [
+      3028821444.436769,
+      3037665655.052605,
+      3037666465.941838
+    ],
+    "mse_after": [
+      3028821444.436769,
+      3037665655.052605,
+      3037666465.941838
+    ],
+    "equal_structures": true,
+    "equal_structure_events": true
+  },
+  "chilledwater:Eagle_office_Elias": {
+    "warnings_before": {
+      "anchored.py: overflow encountered in scalar divide": 2,
+      "_core.py: overflow encountered in square": 18,
+      "_core.py: overflow encountered in multiply": 188,
+      "_core.py: invalid value encountered in divide": 18
+    },
+    "warnings_after": {},
+    "changed_forecasts": [
+      0,
+      0,
+      0
+    ],
+    "max_delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mse_before": [
+      2411253863.9462633,
+      2414704229.768806,
+      2414681836.571614
+    ],
+    "mse_after": [
+      2411253863.9462633,
+      2414704229.768806,
+      2414681836.571614
+    ],
+    "equal_structures": true,
+    "equal_structure_events": true
+  },
+  "chilledwater:Eagle_office_Norbert": {
+    "warnings_before": {},
+    "warnings_after": {},
+    "changed_forecasts": [
+      0,
+      0,
+      0
+    ],
+    "max_delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mse_before": [
+      1106487574.202234,
+      1085419430.6193354,
+      1085476901.209811
+    ],
+    "mse_after": [
+      1106487574.202234,
+      1085419430.6193354,
+      1085476901.209811
+    ],
+    "equal_structures": true,
+    "equal_structure_events": true
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "half_between": {
+    "gates": {
+      "gain": false,
+      "isolated": true,
+      "tail": false
+    },
+    "qualified": false
+  },
+  "core_between": {
+    "gates": {
+      "gain": false,
+      "isolated": true,
+      "tail": false
+    },
+    "qualified": false
+  },
+  "half_toward": {
+    "gates": {
+      "gain": false,
+      "isolated": true,
+      "tail": false
+    },
+    "qualified": false
+  },
+  "core_toward": {
+    "gates": {
+      "gain": false,
+      "isolated": true,
+      "tail": false
+    },
+    "qualified": false
+  },
+  "half_beyond": {
+    "gates": {
+      "gain": false,
+      "isolated": true,
+      "tail": false
+    },
+    "qualified": false
+  },
+  "core_beyond": {
+    "gates": {
+      "gain": false,
+      "isolated": true,
+      "tail": false
+    },
+    "qualified": false
+  }
+}
