@@ -1,5 +1,8 @@
 """Matched causal forecast ladder. State and package remain unchanged."""
 import argparse
+import csv
+from datetime import datetime
+import hashlib
 import importlib.util
 import json
 from pathlib import Path
@@ -95,10 +98,30 @@ def mean_cost(xs):
             for k in xs[0][1]}
 
 
+def load_hvac(file, columns):
+    rows=[]
+    flagged=0
+    with file.open(encoding="utf-8-sig") as f:
+        reader=csv.DictReader(f)
+        names={k.strip():k for k in reader.fieldnames}
+        if len(names)!=len(reader.fieldnames):
+            raise ValueError("duplicate column after trimming")
+        for r in reader:
+            t=datetime.strptime(r[names["Datetime"]],"%m/%d/%Y %H:%M")
+            raw=[r[names[k]] for k in columns]
+            flagged+=raw.count("#VALUE!")
+            vals=[np.nan if v in ("","NA","NaN","#VALUE!") else float(v) for v in raw]
+            rows.append((t,vals))
+    rows.sort(key=lambda v:v[0])
+    if len({t for t,_ in rows})!=len(rows):
+        raise ValueError("duplicate timestamp")
+    return rows,flagged
+
+
 def hvac(m,d):
     result={}
     for k,f in IDS.items():
-        rows=m.load(d/f,(m.X1,m.X2))
+        rows,flagged=load_hvac(d/f,(m.Y,m.X1,m.X2))
         blocks={}; costs=[]; starts=[]
         for run in m.segments(rows):
             if len(run)<720:
@@ -111,7 +134,9 @@ def hvac(m,d):
             for day,b in record(p,y,days,np.arange(len(run))>=W).items():
                 add(blocks,day,b["n"],b["err"])
             starts.append([str(run[0][0]),str(run[-1][0]),len(run)])
-        result[k]={"score":rollup(blocks),"daily":blocks,"fp":mean_cost(costs),"runs":starts}
+        result[k]={"score":rollup(blocks),"daily":blocks,"fp":mean_cost(costs),"runs":starts,
+                   "source_sha256":hashlib.sha256((d/f).read_bytes()).hexdigest(),
+                   "source_spreadsheet_errors_as_missing":flagged}
     return result
 
 
