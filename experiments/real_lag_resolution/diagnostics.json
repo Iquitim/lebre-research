@@ -1,0 +1,382 @@
+{
+  "positive_control": {
+    "choice": [
+      "x",
+      [
+        5,
+        8
+      ],
+      7
+    ],
+    "n": 4000,
+    "n_total": 10000,
+    "test_start_index": 6000,
+    "full_test_rows": 4000,
+    "grouped_mae": 0.6220228718244828,
+    "exact_mae": 0.2758709960877597,
+    "ar_mae": 0.7322863870204924,
+    "ratio": 0.44350619339541375,
+    "block_wins": 24,
+    "blocks": 24
+  },
+  "numpy": "2.3.5",
+  "sources": {
+    "ETTh1.csv": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "ETTh2.csv": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "prsa.zip": "d1b9261c54132f04c374f762f1e5e512af19f95c95fd6bfa1e8ac7e927e3b0b8"
+  },
+  "rows": [
+    {
+      "domain": "ETT",
+      "series": "ETTh1",
+      "test_start": "2017-09-09T12:00:00",
+      "test_end": "2018-06-26T19:00:00",
+      "choice": [
+        "MUFL",
+        [
+          5,
+          8
+        ],
+        5
+      ],
+      "n": 6968,
+      "n_total": 17420,
+      "test_start_index": 10452,
+      "full_test_rows": 6968,
+      "grouped_mae": 0.47591758460466604,
+      "exact_mae": 0.4773214334529173,
+      "ar_mae": 0.46527210486475273,
+      "ratio": 1.0029497730146226,
+      "block_wins": 11,
+      "blocks": 41
+    },
+    {
+      "domain": "ETT",
+      "series": "ETTh2",
+      "test_start": "2017-09-09T12:00:00",
+      "test_end": "2018-06-26T19:00:00",
+      "choice": [
+        "MUFL",
+        [
+          9,
+          16
+        ],
+        10
+      ],
+      "n": 6968,
+      "n_total": 17420,
+      "test_start_index": 10452,
+      "full_test_rows": 6968,
+      "grouped_mae": 0.6156176458608862,
+      "exact_mae": 0.6154230805423038,
+      "ar_mae": 0.6265056632775371,
+      "ratio": 0.9996839510369941,
+      "block_wins": 24,
+      "blocks": 41
+    },
+    {
+      "domain": "Beijing",
+      "series": "Aotizhongxin",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        4
+      ],
+      "n": 13424,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 9.934597086225315,
+      "exact_mae": 9.939804847702986,
+      "ar_mae": 9.999596786170542,
+      "ratio": 1.0005242045985832,
+      "block_wins": 34,
+      "blocks": 82
+    },
+    {
+      "domain": "Beijing",
+      "series": "Changping",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        4
+      ],
+      "n": 13356,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 9.647184563604904,
+      "exact_mae": 9.628143591774815,
+      "ar_mae": 9.490063212798306,
+      "ratio": 0.9980262664506365,
+      "block_wins": 50,
+      "blocks": 82
+    },
+    {
+      "domain": "Beijing",
+      "series": "Dingling",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        3
+      ],
+      "n": 13299,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 8.550263358697825,
+      "exact_mae": 8.545932978142572,
+      "ar_mae": 8.411749614048745,
+      "ratio": 0.9994935383422023,
+      "block_wins": 49,
+      "blocks": 82
+    },
+    {
+      "domain": "Beijing",
+      "series": "Dongsi",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        3
+      ],
+      "n": 13274,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 10.68067833951873,
+      "exact_mae": 10.673147869372274,
+      "ar_mae": 10.611682434420164,
+      "ratio": 0.999294944580571,
+      "block_wins": 46,
+      "blocks": 81
+    },
+    {
+      "domain": "Beijing",
+      "series": "Guanyuan",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        4
+      ],
+      "n": 13516,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 10.063510645890341,
+      "exact_mae": 10.064704101895918,
+      "ar_mae": 10.077178607665326,
+      "ratio": 1.0001185924124862,
+      "block_wins": 44,
+      "blocks": 83
+    },
+    {
+      "domain": "Beijing",
+      "series": "Gucheng",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        3
+      ],
+      "n": 13446,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 10.890037108647295,
+      "exact_mae": 10.895370989650036,
+      "ar_mae": 10.42589144596494,
+      "ratio": 1.0004897945663112,
+      "block_wins": 36,
+      "blocks": 82
+    },
+    {
+      "domain": "Beijing",
+      "series": "Huairou",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "TEMP",
+        [
+          9,
+          16
+        ],
+        11
+      ],
+      "n": 13422,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 8.884363160188267,
+      "exact_mae": 8.881772896236454,
+      "ar_mae": 8.603916926776941,
+      "ratio": 0.999708446862751,
+      "block_wins": 42,
+      "blocks": 83
+    },
+    {
+      "domain": "Beijing",
+      "series": "Nongzhanguan",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        4
+      ],
+      "n": 13387,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 10.396289180813595,
+      "exact_mae": 10.383748716124053,
+      "ar_mae": 10.262667545493915,
+      "ratio": 0.9987937556880695,
+      "block_wins": 53,
+      "blocks": 82
+    },
+    {
+      "domain": "Beijing",
+      "series": "Shunyi",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        3
+      ],
+      "n": 13207,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 10.69647716489948,
+      "exact_mae": 10.69259837315683,
+      "ar_mae": 10.596554006585906,
+      "ratio": 0.9996373767098407,
+      "block_wins": 41,
+      "blocks": 82
+    },
+    {
+      "domain": "Beijing",
+      "series": "Tiantan",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        3
+      ],
+      "n": 13485,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 10.22083550409085,
+      "exact_mae": 10.21683838868798,
+      "ar_mae": 10.23800946445113,
+      "ratio": 0.9996089247888522,
+      "block_wins": 45,
+      "blocks": 83
+    },
+    {
+      "domain": "Beijing",
+      "series": "Wanliu",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        4
+      ],
+      "n": 13562,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 9.81157754550195,
+      "exact_mae": 9.786949155312632,
+      "ar_mae": 9.620009631771078,
+      "ratio": 0.9974898643897884,
+      "block_wins": 53,
+      "blocks": 83
+    },
+    {
+      "domain": "Beijing",
+      "series": "Wanshouxigong",
+      "test_start": "2015-07-25T14:00:00",
+      "test_end": "2017-02-28T23:00:00",
+      "choice": [
+        "DEWP",
+        [
+          3,
+          4
+        ],
+        4
+      ],
+      "n": 13311,
+      "n_total": 35064,
+      "test_start_index": 21038,
+      "full_test_rows": 14026,
+      "grouped_mae": 11.055001837661763,
+      "exact_mae": 11.055756600895966,
+      "ar_mae": 11.110293633235463,
+      "ratio": 1.0000682734607635,
+      "block_wins": 41,
+      "blocks": 83
+    }
+  ],
+  "domains": {
+    "ETT": {
+      "median": 1.0013168620258084,
+      "p90": 1.0026231908168597,
+      "block_wins": 35,
+      "blocks": 82,
+      "passes": false
+    },
+    "Beijing": {
+      "median": 0.9996231507493465,
+      "p90": 1.0004526743509288,
+      "block_wins": 534,
+      "blocks": 988,
+      "passes": false
+    }
+  }
+}
