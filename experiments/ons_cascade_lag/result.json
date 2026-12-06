@@ -1,0 +1,272 @@
+{
+  "sources": {
+    "DADOS_HIDROLOGICOS_HO_2024_01.parquet": "aff37a1b78c3a1404b62d63e28bdcd04e0c19e5b9c9ba018eca28732f340a0d0",
+    "DADOS_HIDROLOGICOS_HO_2024_02.parquet": "94c4316f41f380556c48bb6680f2627f9b336c23b7dcc53453802ee5b3800770",
+    "DADOS_HIDROLOGICOS_HO_2024_03.parquet": "8291a820bec78c1ca7b34e482519bf8fbad3fd45506749dd23f6edb0d32bed90",
+    "DADOS_HIDROLOGICOS_HO_2024_04.parquet": "b518d6a89dad59dacbcf6726c93ec3049c0fd26be8c2b03635d45206c05cd552",
+    "DADOS_HIDROLOGICOS_HO_2024_05.parquet": "f7112884612a34ada7a5e8def10a6c6c17af51203bd554de95bb434bf3141422",
+    "DADOS_HIDROLOGICOS_HO_2024_06.parquet": "a4474fe9d6171faec84153271cfa4789d0325a01dc3af2b1fd2b1909f3648eaa",
+    "DADOS_HIDROLOGICOS_HO_2024_07.parquet": "4ffe25ba8bfea68777b4fe129036dac18fd5b2878a077030cdd0951bbc02c02b",
+    "DADOS_HIDROLOGICOS_HO_2024_08.parquet": "a3b2e00bd5255a44429ed3384f4d2373b4f7e2ebe9c539978da43ca3ffbc6830",
+    "DADOS_HIDROLOGICOS_HO_2024_09.parquet": "90aeb0dbbd9cda3aca3211a52093c598140f5acbc5c5f7a8f9ddf2c861d219c5",
+    "DADOS_HIDROLOGICOS_HO_2024_10.parquet": "c71022b02bfa1af102202658568f1d5cdf33386fd97703409f2ec85a5fab532b",
+    "DADOS_HIDROLOGICOS_HO_2024_11.parquet": "c8d198ec428fc1ec460c8f1245f1a012df70643f6e442f9313e3fe6dcfb83657",
+    "DADOS_HIDROLOGICOS_HO_2024_12.parquet": "2de98d9e22072d56b027651ad59eaf76e08783862b46a0e372dd5f60767819db",
+    "DADOS_HIDROLOGICOS_HO_2025_01.parquet": "0a9b5c0e9975be4f71f7590d547261746fcfee630699ad38d64e6887a1f74157",
+    "DADOS_HIDROLOGICOS_HO_2025_02.parquet": "d26dd9472e1cb098964da2e188f1bcf92c8c546c9443f79b4a0591bd13f74fe7",
+    "DADOS_HIDROLOGICOS_HO_2025_03.parquet": "2b0e4700e975704c0a2a38483b812f8069f9d42fd2a22b5d1a9351b6200065ad",
+    "DADOS_HIDROLOGICOS_HO_2025_04.parquet": "0603b5bae797d687702bd5528dbb5cceb126e7fb7ec2fd3bea7ef858b09417ba",
+    "DADOS_HIDROLOGICOS_HO_2025_05.parquet": "09b3afb740f7e6940d9615472a155ae1c96204fba4fe377d0f46fabe347dd8a4",
+    "DADOS_HIDROLOGICOS_HO_2025_06.parquet": "1b92047eccf0e92b81bf0152c1bd42f9b67663e4b59a1d9c298f581a79f32f59",
+    "DADOS_HIDROLOGICOS_HO_2025_07.parquet": "6990ceff18c61cbf0ea592d801fe6b938eea299d92e33fb40eeefcf8f4622071",
+    "DADOS_HIDROLOGICOS_HO_2025_08.parquet": "6384578b2421918bb0e3d2b17de6cc4a2a4b2053e3b576f345c374e9dd4eee10",
+    "DADOS_HIDROLOGICOS_HO_2025_09.parquet": "2c2a30030648cb1d67cd54db2ff6ea9528ee49c1346a03fe03c04759b555aed2",
+    "DADOS_HIDROLOGICOS_HO_2025_10.parquet": "93189dc9721677908f47d4df14a6052d2aa6b8c324d029f544796aba527e4918",
+    "DADOS_HIDROLOGICOS_HO_2025_11.parquet": "76df37cda8e07089722c8cfd8f838db41519428b36e2f279232a25b32c4c9fe1",
+    "DADOS_HIDROLOGICOS_HO_2025_12.parquet": "2ba7839e459964d7648f9922fc3538b45fec46bb8a1e5bb00c55d7b7f2771800",
+    "DADOS_HIDROLOGICOS_HO_2026_01.parquet": "d5131651a63c3b5b7349838f8a61a2e68cd1a02eff63a77f8a818bb40be80518",
+    "DADOS_HIDROLOGICOS_HO_2026_02.parquet": "fe2eed2d48989fffd7809518c5c4ea3cb2ceaf7a84337ca68559c83f22a42a85",
+    "DADOS_HIDROLOGICOS_HO_2026_03.parquet": "ab0063c84e0e86e862993ab7d90857a3f436e287ba36457dc408cb382407000a",
+    "DADOS_HIDROLOGICOS_HO_2026_04.parquet": "db8d8814e983076ad220e0127d2c564cfb478a4ff9446ec69b234dd008e33157",
+    "DADOS_HIDROLOGICOS_HO_2026_05.parquet": "177d3e44d9581d44b63a56473626eb55c30da7b16820b818a8edd459a074cbbf",
+    "DADOS_HIDROLOGICOS_HO_2026_06.parquet": "2238fe8a2600db0ed25acc70c4402add2015bb98bd21d4807c8cdb7c319075f5",
+    "DADOS_HIDROLOGICOS_HO_2026_07.parquet": "0dee8869804d81da48a0139968c67fc2749f2a27f2eea4c5a7ac6df34e048223",
+    "DADOS_HIDROLOGICOS_HO_2026_08.parquet": "2cc29eb2cf7c0ab3a7c4eb372f83a19709067aa56a5e40bf51e5606bb9e4f8e9",
+    "DADOS_HIDROLOGICOS_HO_2026_09.parquet": "32bed8cb78d0e067c7e41972e589bd8d1f60b61261a83f37217e77ad11564b9e",
+    "DADOS_HIDROLOGICOS_HO_2026_10.parquet": "c77f473bc8781efc1f1403356aea9fafd396bf7af41fd4f5c823ca51a5e3ea39",
+    "DADOS_HIDROLOGICOS_HO_2026_11.parquet": "2f4470de268ce24e00cca2c55b56d6353cc1e3b83f96da6f194ff1b6124de2a6"
+  },
+  "source_audit": {
+    "CAMARGOS": {
+      "raw_rows": 25543,
+      "hours_with_rows": 25543,
+      "valid_hours": 25288,
+      "duplicate_hours": 0,
+      "conflicting_hours": 0
+    },
+    "ITUTINGA": {
+      "raw_rows": 25535,
+      "hours_with_rows": 25535,
+      "valid_hours": 25324,
+      "duplicate_hours": 0,
+      "conflicting_hours": 0
+    }
+  },
+  "numpy": "2.3.5",
+  "hour_start_first": "2024-01-01T00",
+  "hour_start_stop_exclusive": "2026-12-01T00",
+  "coverage": 0.9832834331337326,
+  "n": 7882,
+  "total_hours": 8016,
+  "fit_rows": 7257,
+  "selection_rows": 8205,
+  "mae": {
+    "persistence": 1.8924130931235728,
+    "ar": 2.004180496813371,
+    "grouped": 2.472436435944227,
+    "placebo": 2.0058410831505973,
+    "delayed": 2.062587724693331
+  },
+  "versus_ar": {
+    "grouped": {
+      "ratio": 1.2336396047538527,
+      "ci95": [
+        1.024373068539067,
+        1.4743232514491553
+      ],
+      "calendar_blocks": 48,
+      "improved_blocks": 30,
+      "monthly": {
+        "2026-01": {
+          "n": 744,
+          "candidate_mae": 0.6182017682824472,
+          "reference_mae": 0.66063880199079
+        },
+        "2026-02": {
+          "n": 672,
+          "candidate_mae": 0.7561146554102747,
+          "reference_mae": 1.0921779940944016
+        },
+        "2026-03": {
+          "n": 636,
+          "candidate_mae": 4.994877022511086,
+          "reference_mae": 3.555531843958116
+        },
+        "2026-04": {
+          "n": 720,
+          "candidate_mae": 6.139276847825865,
+          "reference_mae": 2.485011253643804
+        },
+        "2026-05": {
+          "n": 744,
+          "candidate_mae": 4.631796043903914,
+          "reference_mae": 2.5886134362425874
+        },
+        "2026-06": {
+          "n": 720,
+          "candidate_mae": 1.2777906598293705,
+          "reference_mae": 1.2404657913304078
+        },
+        "2026-07": {
+          "n": 744,
+          "candidate_mae": 0.9088110993561513,
+          "reference_mae": 1.3788139995343047
+        },
+        "2026-08": {
+          "n": 744,
+          "candidate_mae": 1.0271441751307022,
+          "reference_mae": 1.6138156351252078
+        },
+        "2026-09": {
+          "n": 720,
+          "candidate_mae": 1.4675016438737032,
+          "reference_mae": 2.139590409322584
+        },
+        "2026-10": {
+          "n": 718,
+          "candidate_mae": 3.090269761704123,
+          "reference_mae": 3.252385202576446
+        },
+        "2026-11": {
+          "n": 720,
+          "candidate_mae": 2.5567230262088527,
+          "reference_mae": 2.221760493219859
+        }
+      }
+    },
+    "placebo": {
+      "ratio": 1.0008285612697394,
+      "ci95": [
+        0.9996288897163775,
+        1.0021400875703492
+      ],
+      "calendar_blocks": 48,
+      "improved_blocks": 17,
+      "monthly": {
+        "2026-01": {
+          "n": 744,
+          "candidate_mae": 0.6621714065523049,
+          "reference_mae": 0.66063880199079
+        },
+        "2026-02": {
+          "n": 672,
+          "candidate_mae": 1.0933173807065006,
+          "reference_mae": 1.0921779940944016
+        },
+        "2026-03": {
+          "n": 636,
+          "candidate_mae": 3.5566156846788295,
+          "reference_mae": 3.555531843958116
+        },
+        "2026-04": {
+          "n": 720,
+          "candidate_mae": 2.4960183852971247,
+          "reference_mae": 2.485011253643804
+        },
+        "2026-05": {
+          "n": 744,
+          "candidate_mae": 2.5821061502559073,
+          "reference_mae": 2.5886134362425874
+        },
+        "2026-06": {
+          "n": 720,
+          "candidate_mae": 1.2413966476383642,
+          "reference_mae": 1.2404657913304078
+        },
+        "2026-07": {
+          "n": 744,
+          "candidate_mae": 1.3795791358545937,
+          "reference_mae": 1.3788139995343047
+        },
+        "2026-08": {
+          "n": 744,
+          "candidate_mae": 1.6151574684325423,
+          "reference_mae": 1.6138156351252078
+        },
+        "2026-09": {
+          "n": 720,
+          "candidate_mae": 2.1454116585951164,
+          "reference_mae": 2.139590409322584
+        },
+        "2026-10": {
+          "n": 718,
+          "candidate_mae": 3.2489683668333926,
+          "reference_mae": 3.252385202576446
+        },
+        "2026-11": {
+          "n": 720,
+          "candidate_mae": 2.2265298902210473,
+          "reference_mae": 2.221760493219859
+        }
+      }
+    },
+    "delayed": {
+      "ratio": 1.0291426984609553,
+      "ci95": [
+        0.9620080314344083,
+        1.1026141019371818
+      ],
+      "calendar_blocks": 48,
+      "improved_blocks": 37,
+      "monthly": {
+        "2026-01": {
+          "n": 744,
+          "candidate_mae": 0.573101762697526,
+          "reference_mae": 0.66063880199079
+        },
+        "2026-02": {
+          "n": 672,
+          "candidate_mae": 0.9717150371831457,
+          "reference_mae": 1.0921779940944016
+        },
+        "2026-03": {
+          "n": 636,
+          "candidate_mae": 3.8993645527356255,
+          "reference_mae": 3.555531843958116
+        },
+        "2026-04": {
+          "n": 720,
+          "candidate_mae": 3.43247853151945,
+          "reference_mae": 2.485011253643804
+        },
+        "2026-05": {
+          "n": 744,
+          "candidate_mae": 3.0511757482013735,
+          "reference_mae": 2.5886134362425874
+        },
+        "2026-06": {
+          "n": 720,
+          "candidate_mae": 1.1541886277805133,
+          "reference_mae": 1.2404657913304078
+        },
+        "2026-07": {
+          "n": 744,
+          "candidate_mae": 1.2291868377285189,
+          "reference_mae": 1.3788139995343047
+        },
+        "2026-08": {
+          "n": 744,
+          "candidate_mae": 1.4716440128804051,
+          "reference_mae": 1.6138156351252078
+        },
+        "2026-09": {
+          "n": 720,
+          "candidate_mae": 2.002314738762106,
+          "reference_mae": 2.139590409322584
+        },
+        "2026-10": {
+          "n": 718,
+          "candidate_mae": 3.234271374081116,
+          "reference_mae": 3.252385202576446
+        },
+        "2026-11": {
+          "n": 720,
+          "candidate_mae": 1.8780189602071515,
+          "reference_mae": 2.221760493219859
+        }
+      }
+    }
+  },
+  "stage1_pass": false,
+  "stage2": null
+}
